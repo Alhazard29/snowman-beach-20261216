@@ -258,6 +258,13 @@ def draw():
     drop(610, 528, 17, C("#ff8fab"))                      # scoop drip
     circle(567, 414, 17, C("#e63946")); ellipse_ring(567, 414, 17, 17, 5, NAVY)
     arc(567, 398, 14, 12, 250, 350, 6, C("#5a8f3e"))
+    # the scoop is melting too: a second drip off its left side, a falling
+    # pink drop below the cone tip, and a bright glint across the coin
+    drop(528, 536, 14, C("#ff8fab"))
+    drop(600, 618, 8, C("#ffb3c2"))
+    drop(600, 652, 13, C("#ff8fab"))
+    line(656, 532, 680, 510, 7, WHITE)
+    circle(688, 524, 4, WHITE)
 
     # ---- ice-cream cart ----
     rect(596, 726, 248, 150, C("#ff5964"))
